@@ -1,0 +1,37 @@
+# Use Zsh even if the desktop session still exports SHELL=/bin/bash.
+command = zsh
+
+maximize = true
+
+# Fallback for GTK startup on GNOME Wayland: Ghostty clamps these to the screen.
+window-width = 999
+window-height = 999
+
+# Zoom in with Ctrl+Shift+= (Ctrl+Shift+Plus on a US keyboard).
+keybind = ctrl+==unbind
+keybind = ctrl++=unbind
+keybind = ctrl+shift+==increase_font_size:1
+keybind = ctrl+shift++=increase_font_size:1
+
+# Warm charcoal and terracotta, inspired by Claude Code.
+background = #1d1a19
+foreground = #ede4dc
+cursor-color = #e89473
+selection-background = #583b32
+selection-foreground = #fff2e9
+palette = 0=#26211f
+palette = 1=#ee857d
+palette = 2=#aec78f
+palette = 3=#dfb475
+palette = 4=#a4b7d7
+palette = 5=#c6a6d5
+palette = 6=#9dc6bf
+palette = 7=#ded1c8
+palette = 8=#998b84
+palette = 9=#ff9c93
+palette = 10=#c3dba5
+palette = 11=#f4cb8f
+palette = 12=#bdcfee
+palette = 13=#dfbdeb
+palette = 14=#b8dfd7
+palette = 15=#fff2e9
